@@ -1,0 +1,46 @@
+import React, { useEffect, useState } from 'react'
+import { Link, Outlet, useLoaderData, useParams } from 'react-router-dom'
+import Nav from '../layouteComponents/Nav'
+import ChildOfLessonStyling from './ChildOfLessonStyling'
+import Footer from '../layouteComponents/Footer'
+
+const ChildOfLesson = () => {
+    const { Lesson_no } = useParams()
+    console.log(Lesson_no)
+    const data = useLoaderData()
+    // console.log(data)
+
+    // const [singleCard, setSingleCard] = useState({})
+    const [singleCard, setSingleCard] = useState([])
+    console.log(singleCard)
+    useEffect(() => {
+        if (Lesson_no) {
+            const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no == Lesson_no)
+            setSingleCard(selectedCard)
+        }
+        if (!Lesson_no) {
+            setSingleCard(data)
+        }
+    }, [data, Lesson_no])
+    return (
+        <div>
+            <nav>
+                <Nav />
+            </nav>
+            <main className='lg:grid grid-cols-2 gap-10 xl:max-w-[70vw] lg:max-w-[90vw] md:max-w-[70vw] max-w-[80vw] mx-auto my-20'>
+                {
+                    singleCard.map(cards =>
+                        <ChildOfLessonStyling key={cards.id} cards={cards} />
+                    )
+                }
+            </main>
+
+            <Footer />
+
+
+
+        </div>
+    )
+}
+
+export default ChildOfLesson
