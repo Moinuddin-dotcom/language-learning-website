@@ -1,15 +1,15 @@
 import React, { useContext } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 import { AuthContext } from '../Provider/AuthProvider'
 
 const Nav = () => {
     const { user, logOut } = useContext(AuthContext)
     const navLinks = <>
-        <li className='font-semibold'> <Link to={"/"} >Home</Link></li>
-        <li className='font-semibold'> <Link to={"/learning"} >Start learning</Link></li>
-        <li className='font-semibold'> <Link to={"/tutorial"} >Tutorials</Link></li>
-        <li className='font-semibold'> <Link to={"/about"} >About us</Link></li>
-        <li className='font-semibold'> <Link to={"/profile"} >My profile</Link></li>
+        <li className='font-semibold'> <NavLink to={"/"} >Home</NavLink></li>
+        <li className='font-semibold'> <NavLink to={"/learning"} >Start learning</NavLink></li>
+        <li className='font-semibold'> <NavLink to={"/tutorial"} >Tutorials</NavLink></li>
+        <li className='font-semibold'> <NavLink to={"/about"} >About us</NavLink></li>
+        <li className='font-semibold'> <NavLink to={"/profile"} >My profile</NavLink></li>
     </>
     return (
         <div className="navbar bg-base-100 max-w-[90vw] mx-auto">
@@ -43,11 +43,13 @@ const Nav = () => {
                 </ul>
             </div>
             <div className="navbar-end space-x-2">
-                {/* <div className='name btn'>
-                    <img src="" alt="" />
-                </div> */}
-                {user && user?.email ? <div className="email btn">{user?.email}</div> : ""}
-
+                {user && user?.email ?
+                    <div className='photo'>
+                        <img className='w-10 rounded-full' src={user?.photoURL} alt="" />
+                    </div>
+                    : ""
+                }
+                {/* <div className="email btn">{user?.email}</div> */}
                 {
                     user && user?.email ?
                         <button onClick={logOut} className="btn">Log out</button>

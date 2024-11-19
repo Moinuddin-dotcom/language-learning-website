@@ -1,27 +1,34 @@
 import { useEffect, useState } from "react"
 import { createContext } from "react"
 import app from "../Firebase/Firebase.config"
-import { createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "firebase/auth";
+import { createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut, updateProfile } from "firebase/auth";
 
 export const AuthContext = createContext()
 const auth = getAuth(app)
 
 const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null)
-    console.log(user)
+    const [loading, setLoading] = useState(true)
+    console.log(user, loading)
 
     const creatUser = (email, password) => {
+        setLoading(true)
         return createUserWithEmailAndPassword(auth, email, password)
     }
 
     const userlogIn = (email, password) => {
-        // setLoading(true)
+        setLoading(true)
         return signInWithEmailAndPassword(auth, email, password)
 
     }
 
+    const updateUserProfile = (userData) => {
+      return updateProfile(auth.currentUser, userData)
+    }
+    
+
     const logOut = () => {
-        // setLoading(true)
+        setLoading(true)
         return signOut(auth)
             .then(() => {
                 console.log("User signed out")
@@ -38,6 +45,7 @@ const AuthProvider = ({ children }) => {
     useEffect(() => {
         const unsubscribe = onAuthStateChanged((auth), currentUser => {
             setUser(currentUser)
+            setLoading(false)
             // console.log(currentUser)
         })
         return () => {
@@ -52,7 +60,9 @@ const AuthProvider = ({ children }) => {
         setUser,
         creatUser,
         logOut,
-        userlogIn
+        userlogIn,
+        loading,
+        updateUserProfile
     }
     return (
         <AuthContext.Provider value={authInfo}>

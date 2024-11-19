@@ -7,7 +7,7 @@ const ChildOfLessonStyling = ({ cards }) => {
     <div>
       <div className="card lg:card-side bg-base-100 shadow-xl  border-2 p-5 gap-5 hover:from-orange-500 bg-gradient-to-r hover:to-emerald-500 hover:text-white ">
 
-        <div className='lg:w-[400px]   rounded-xl flex justify-center items-center font-bold text-4xl bg-gradient-to-r from-indigo-500 from-10% via-sky-500 via-30% to-emerald-500 to-90% hover:from-pink-500 hover:to-orange-500 text-white'>
+        <div className='lg:w-[400px] rounded-xl flex justify-center items-center font-bold text-4xl bg-gradient-to-r from-indigo-500 from-10% via-sky-500 via-30% to-emerald-500 to-90% hover:from-pink-500 hover:to-orange-500 text-white'>
           {word}
         </div>
         <div className="">

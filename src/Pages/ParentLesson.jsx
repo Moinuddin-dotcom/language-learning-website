@@ -37,7 +37,7 @@ const ParentLesson = () => {
 
                     {/* tutorial section */}
                     <div className="tutorial space-y-5 col-span-6">
-                        <button className="btn w-full">Tutorials:</button>
+                        <button className="btn btn-warning w-full">Tutorials:</button>
                         {/* <video src="https://www.youtube.com/watch?v=fOwU3Iav72c"></video> */}
                         <iframe
                             width="100%"

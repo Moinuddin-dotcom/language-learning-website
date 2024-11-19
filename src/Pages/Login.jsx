@@ -1,9 +1,16 @@
-import React, { useContext } from 'react'
-import { Link } from 'react-router-dom'
+import React, { useContext, useState } from 'react'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { AuthContext } from '../Provider/AuthProvider'
+import { FaRegEye } from 'react-icons/fa'
+import { RiEyeCloseLine } from 'react-icons/ri'
+import socialbg from "../../sitePicture/social.jpg"
 
 const Login = () => {
     const { userlogIn, setUser } = useContext(AuthContext)
+    const [showPassword, setShowPassword] = useState(false);
+    const location = useLocation()
+    const navigate = useNavigate()
+    console.log(location)
 
 
     const handleLogin = (e) => {
@@ -18,6 +25,7 @@ const Login = () => {
                 const user = result.user
                 console.log("User logged in", user)
                 setUser(user)
+                navigate(location?.state ? location.state : "/")
             })
             .catch(err => {
                 console.log(err.message)
@@ -27,7 +35,7 @@ const Login = () => {
     return (
         <div>
 
-            <main className='min-h-screen flex justify-center items-center'>
+            <main className='min-h-screen flex justify-center items-center gap-10'>
                 <div className="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl p-10">
                     <h1 className='text-center'> Log in Dashboard</h1>
                     <form onSubmit={handleLogin} className="card-body">
@@ -41,7 +49,14 @@ const Login = () => {
                             <label className="label">
                                 <span className="label-text">Password</span>
                             </label>
-                            <input type="password" name='password' placeholder="password" className="input input-bordered" required />
+                            <input type={showPassword ? "text" : "password"} name='password' placeholder="password" className="input input-bordered" required />
+                            <button
+                                onClick={() => setShowPassword(!showPassword)}
+                                className="btn btn-sm absolute right-20 bottom-[305px]">
+                                {
+                                    showPassword ? <FaRegEye /> : <RiEyeCloseLine />
+                                }
+                            </button>
                             <label className="label">
                                 <a href="#" className="label-text-alt link link-hover">Forgot password?</a>
                             </label>
@@ -49,12 +64,26 @@ const Login = () => {
                         <div className="form-control mt-6">
                             <button className="btn btn-primary">Login</button>
                         </div>
+
                         <div>
                             <p className="text-center text-gray-600">Don't have an account?
                                 <Link to={"/auth/register"} className="link link-hover">Register</Link>
                             </p>
                         </div>
                     </form>
+                </div>
+                {/* Social */}
+                <div className="card bg-base-100 image-full w-96 shadow-xl">
+                    <figure>
+                        <img
+                            src={socialbg}
+                            alt="icon" />
+                    </figure>
+                    <div className="card-body flex justify-center items-center">
+                        <h2 className=" text-center text-2xl font-bold">Social</h2>
+                        <button className="btn btn-primary w-full">Log in with google</button>
+
+                    </div>
                 </div>
             </main>
         </div>

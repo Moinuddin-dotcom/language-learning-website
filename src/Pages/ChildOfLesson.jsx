@@ -12,15 +12,20 @@ const ChildOfLesson = () => {
 
     // const [singleCard, setSingleCard] = useState({})
     const [singleCard, setSingleCard] = useState([])
+    // const [loading, setloading] = useState(true)
+    // console.log(loading)
     console.log(singleCard)
     useEffect(() => {
         if (Lesson_no) {
             const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no == Lesson_no)
             setSingleCard(selectedCard)
-        }
-        if (!Lesson_no) {
-            setSingleCard(data)
-        }
+            // setloading(selectedCard)
+        } 
+        // if (!Lesson_no) {
+        //     // setSingleCard(singleCard)
+        //     const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no !== Lesson_no)
+        //     setSingleCard(selectedCard)
+        // }
     }, [data, Lesson_no])
     return (
         <div>

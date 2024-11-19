@@ -10,6 +10,8 @@ import AboutUs from "../layout/AboutUs"
 import AuthLayout from "../layout/AuthLayout"
 import Login from "../Pages/Login"
 import Register from "../Pages/Register"
+import PrivateRouter from "./PrivateRouter"
+import MyProfile from "../layout/MyProfile"
 
 
 const Router = createBrowserRouter([
@@ -29,12 +31,22 @@ const Router = createBrowserRouter([
     },
     {
         path: "/learning/:Lesson_no",
-        element: <ChildOfLesson />,
+        element:
+            <PrivateRouter>
+                <ChildOfLesson />
+            </PrivateRouter>,
         loader: () => fetch('AllLesson.json')
     },
     {
         path: "/about",
         element: <AboutUs />
+    },
+    {
+        path: "profile",
+        element:
+            <PrivateRouter>
+                <MyProfile />
+            </PrivateRouter>
     },
     {
         path: "auth",
