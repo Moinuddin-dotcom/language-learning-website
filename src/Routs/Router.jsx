@@ -21,7 +21,7 @@ const Router = createBrowserRouter([
         path: "/learning",
         element: <ParentLesson />,
         // loader: () => fetch('Lesson.json')
-        loader: () => fetch('OnlyLesson.json'),
+        loader: () => fetch('/OnlyLesson.json'),
     },
     {
         path: "/tutorial",

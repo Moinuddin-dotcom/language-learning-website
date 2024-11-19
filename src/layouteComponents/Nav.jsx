@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { AuthContext } from '../Provider/AuthProvider'
 
 const Nav = () => {
-    const { user } = useContext(AuthContext)
+    const { user, logOut } = useContext(AuthContext)
     const navLinks = <>
         <li className='font-semibold'> <Link to={"/"} >Home</Link></li>
         <li className='font-semibold'> <Link to={"/learning"} >Start learning</Link></li>
@@ -43,16 +43,18 @@ const Nav = () => {
                 </ul>
             </div>
             <div className="navbar-end space-x-2">
-                <div className='name btn'>
+                {/* <div className='name btn'>
                     <img src="" alt="" />
-                </div>
-                <div className='name btn'>
-                    {user && user.name}
-                </div>
-                {/* <div className="email btn">
-                    {user.email}
                 </div> */}
-                <Link to={"/auth/login"} className="btn">Log in</Link>
+                {user && user?.email ? <div className="email btn">{user?.email}</div> : ""}
+
+                {
+                    user && user?.email ?
+                        <button onClick={logOut} className="btn">Log out</button>
+                        :
+                        <Link to={"/auth/login"} className="btn">Log in</Link>
+                }
+                {/* <Link to={"/auth/login"} className="btn">Log in</Link> */}
             </div>
         </div>
     )
