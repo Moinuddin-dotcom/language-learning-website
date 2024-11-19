@@ -6,6 +6,8 @@ import StartLearningDetails from "../Pages/ChildOfLesson"
 import AllLearning from "../Pages/ChildOfLessonStyling"
 import ParentLesson from "../Pages/ParentLesson"
 import ChildOfLesson from "../Pages/ChildOfLesson"
+import AboutUs from "../layout/AboutUs"
+import AuthLayout from "../layout/AuthLayout"
 
 
 const Router = createBrowserRouter([
@@ -27,6 +29,28 @@ const Router = createBrowserRouter([
         path: "/learning/:Lesson_no",
         element: <ChildOfLesson />,
         loader: () => fetch('AllLesson.json')
+    },
+    {
+        path: "/about",
+        element: <AboutUs />
+    },
+    {
+        path: "auth",
+        element: <AuthLayout />,
+        children: [
+            {
+                path: "/auth/login",
+                element: <h1>Login</h1>
+            },
+            {
+                path: "/auth/register",
+                element: <h1>Register</h1>
+            }
+        ]
+    },
+    {
+        path: "*",
+        element: <h1>Error</h1>
     }
 ])
 
