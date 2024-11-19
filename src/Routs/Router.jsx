@@ -8,6 +8,8 @@ import ParentLesson from "../Pages/ParentLesson"
 import ChildOfLesson from "../Pages/ChildOfLesson"
 import AboutUs from "../layout/AboutUs"
 import AuthLayout from "../layout/AuthLayout"
+import Login from "../Pages/Login"
+import Register from "../Pages/Register"
 
 
 const Router = createBrowserRouter([
@@ -40,11 +42,11 @@ const Router = createBrowserRouter([
         children: [
             {
                 path: "/auth/login",
-                element: <h1>Login</h1>
+                element: <Login />
             },
             {
                 path: "/auth/register",
-                element: <h1>Register</h1>
+                element: <Register />
             }
         ]
     },
