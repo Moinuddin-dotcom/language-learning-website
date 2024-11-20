@@ -4,12 +4,16 @@ import { Link, useLoaderData } from 'react-router-dom'
 import StartLearningCard from './ParentLessonStyling'
 import ParentLessonStyling from './ParentLessonStyling'
 import Footer from '../layouteComponents/Footer'
+import { Helmet } from 'react-helmet-async'
 
 const ParentLesson = () => {
     const allData = useLoaderData()
     // console.log(allData)
     return (
         <div>
+            <Helmet>
+                <title>Start-learning</title>
+            </Helmet>
             <nav>
                 <Nav />
             </nav>

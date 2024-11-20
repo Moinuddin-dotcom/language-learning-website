@@ -1,10 +1,14 @@
 import React from 'react'
 import Nav from '../layouteComponents/Nav'
 import Footer from '../layouteComponents/Footer'
+import { Helmet } from 'react-helmet-async'
 
 const AboutUs = () => {
     return (
         <div>
+            <Helmet>
+                <title>Lingo Bingo | AboutUs</title>
+            </Helmet>
             <nav>
                 <Nav />
             </nav>

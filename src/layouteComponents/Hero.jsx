@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import heroImg from "../../sitePicture/Hero_image.avif"
 import heroImg1 from "../../sitePicture/bannerImg1.jpg"
 import heroImg2 from "../../sitePicture/bannerImg2.jpg"
@@ -47,10 +48,10 @@ const Hero = () => {
                 </div>
                 {/* end */}
                 <div>
-                    <h1 className="text-5xl font-bold">Which <span className="text-orange-500">language</span> do you want to learn?</h1>
+                    <h1 className="text-5xl font-bold">Want to learn  <span className="text-orange-500">Turkish language?</span> </h1>
                     <div className="space-x-10 my-5 text-center lg:text-start">
-                        <button className="btn md:btn-wide bg-white border-2 hover:bg-warning">Italian</button>
-                        <button className="btn md:btn-wide bg-white border-2 hover:bg-warning">Turkish</button>
+                        {/* <button className="btn md:btn-wide bg-white border-2 hover:bg-warning">Italian</button> */}
+                        <Link to={"/learning"} className="btn md:btn-wide bg-white border-2 hover:bg-warning">Start learning Turkish</Link>
                     </div>
                 </div>
             </div>

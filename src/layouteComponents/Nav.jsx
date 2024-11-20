@@ -1,6 +1,7 @@
 import React, { useContext } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { AuthContext } from '../Provider/AuthProvider'
+import 'animate.css';
 
 const Nav = () => {
     const { user, logOut } = useContext(AuthContext)
@@ -9,7 +10,9 @@ const Nav = () => {
         <li className='font-semibold'> <NavLink to={"/learning"} >Start learning</NavLink></li>
         <li className='font-semibold'> <NavLink to={"/tutorial"} >Tutorials</NavLink></li>
         <li className='font-semibold'> <NavLink to={"/about"} >About us</NavLink></li>
-        <li className='font-semibold'> <NavLink to={"/profile"} >My profile</NavLink></li>
+        {
+            user && user?.email && <li className='font-semibold'> <NavLink to={"/profile"} >My profile</NavLink></li>
+        }
     </>
     return (
         <div className="navbar bg-base-100 max-w-[90vw] mx-auto">
@@ -35,7 +38,9 @@ const Nav = () => {
                         {navLinks}
                     </ul>
                 </div>
-                <a className="btn btn-ghost text-xl">Lingo Bingo</a>
+                <Link to={"/"} className=" text-xl font-bold text-orange-600 animate__animated animate__bounce ">
+                
+                    Lingo Bingo</Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">

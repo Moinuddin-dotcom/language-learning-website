@@ -1,9 +1,14 @@
 import React from 'react'
 import Nav from '../layouteComponents/Nav'
+import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 
 const Tutorial = () => {
     return (
         <div className='main'>
+            <Helmet>
+                <title>Lingo Bingo | Tutorial</title>
+            </Helmet>
             <nav>
                 <Nav />
             </nav>
@@ -19,6 +24,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                     <div>
                         <iframe
@@ -30,6 +36,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                     <div>
                         <iframe
@@ -41,6 +48,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                     <div>
                         <iframe
@@ -52,6 +60,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                     <div>
                         <iframe
@@ -63,6 +72,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                     <div>
                         <iframe
@@ -74,6 +84,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
+                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
                     </div>
                 </div>
             </main>

@@ -5,6 +5,7 @@ import toast, { Toaster } from 'react-hot-toast';
 import { FaRegEye } from 'react-icons/fa';
 import { RiEyeCloseLine } from 'react-icons/ri';
 import socialbg from "../../sitePicture/social.jpg"
+import { Helmet } from 'react-helmet-async';
 
 const Register = () => {
     const { creatUser, setUser, updateUserProfile, handleGoolgeLogIn } = useContext(AuthContext)
@@ -75,6 +76,9 @@ const Register = () => {
     return (
         <div>
             <Toaster />
+            <Helmet>
+                <title>Lingo Bingo | Register</title>
+            </Helmet>
             <main className='min-h-screen flex justify-center items-center gap-10'>
                 <div className="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl p-10">
                     <h1 className='text-center'> Register in Dashboard</h1>

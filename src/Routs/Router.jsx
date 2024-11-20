@@ -12,12 +12,21 @@ import Login from "../Pages/Login"
 import Register from "../Pages/Register"
 import PrivateRouter from "./PrivateRouter"
 import MyProfile from "../layout/MyProfile"
+import Error from "../layout/Error"
+import Count from "../layouteComponents/Count"
 
 
 const Router = createBrowserRouter([
     {
         path: "/",
-        element: <Home />
+        element: <Home />,
+        errorElement: <Error />,
+        children: [
+            {
+                path: "/",
+                element: <Count />
+            }
+        ]
     },
     {
         path: "/learning",
@@ -35,7 +44,7 @@ const Router = createBrowserRouter([
             <PrivateRouter>
                 <ChildOfLesson />
             </PrivateRouter>,
-        loader: () => fetch('AllLesson.json')
+        loader: () => fetch('/AllLesson.json')
     },
     {
         path: "/about",
@@ -62,10 +71,10 @@ const Router = createBrowserRouter([
             }
         ]
     },
-    {
-        path: "*",
-        element: <h1>Error</h1>
-    }
+    // {
+    //     path: "*",
+    //     element: <h1>Error</h1>
+    // }
 ])
 
 export default Router

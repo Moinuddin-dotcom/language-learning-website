@@ -3,10 +3,15 @@ import Head from '../layouteComponents/Head'
 import Nav from '../layouteComponents/Nav'
 import Hero from '../layouteComponents/Hero'
 import Footer from '../layouteComponents/Footer'
+import { Outlet } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 
 const Home = () => {
     return (
         <div>
+            <Helmet>
+                <title>Lingo Bingo | Home</title>
+            </Helmet>
             <header>
                 <Head />
             </header>
@@ -17,7 +22,7 @@ const Home = () => {
                 <Hero />
             </main>
             <section>
-                Here is outlet section
+                <Outlet />
             </section>
             <footer>
                 <Footer />

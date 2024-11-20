@@ -1,11 +1,15 @@
 import React, { useContext } from 'react'
 import Nav from '../layouteComponents/Nav'
 import { AuthContext } from '../Provider/AuthProvider'
+import { Helmet } from 'react-helmet-async'
 
 const MyProfile = () => {
     const { user } = useContext(AuthContext)
     return (
         <div>
+            <Helmet>
+                <title>Lingo Bingo | MyProfile</title>
+            </Helmet>
             <nav>
                 <Nav />
             </nav>

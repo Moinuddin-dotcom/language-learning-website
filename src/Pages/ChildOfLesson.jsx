@@ -3,6 +3,7 @@ import { Link, Outlet, useLoaderData, useParams } from 'react-router-dom'
 import Nav from '../layouteComponents/Nav'
 import ChildOfLessonStyling from './ChildOfLessonStyling'
 import Footer from '../layouteComponents/Footer'
+import { Helmet } from 'react-helmet-async'
 
 const ChildOfLesson = () => {
     const { Lesson_no } = useParams()
@@ -20,7 +21,7 @@ const ChildOfLesson = () => {
             const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no == Lesson_no)
             setSingleCard(selectedCard)
             // setloading(selectedCard)
-        } 
+        }
         // if (!Lesson_no) {
         //     // setSingleCard(singleCard)
         //     const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no !== Lesson_no)
@@ -29,6 +30,9 @@ const ChildOfLesson = () => {
     }, [data, Lesson_no])
     return (
         <div>
+            <Helmet>
+                <title>Lesson no: {Lesson_no}</title>
+            </Helmet>
             <nav>
                 <Nav />
             </nav>
