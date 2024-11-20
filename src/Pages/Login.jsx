@@ -6,11 +6,24 @@ import { RiEyeCloseLine } from 'react-icons/ri'
 import socialbg from "../../sitePicture/social.jpg"
 
 const Login = () => {
-    const { userlogIn, setUser } = useContext(AuthContext)
+    const { userlogIn, setUser, handleGoolgeLogIn } = useContext(AuthContext)
     const [showPassword, setShowPassword] = useState(false);
     const location = useLocation()
     const navigate = useNavigate()
     console.log(location)
+
+    const handleGoolge = () => {
+        handleGoolgeLogIn()
+            .then((result) => {
+                console.log(result.user)
+                setUser(result.user)
+                navigate("/")
+            })
+            .catch((error) => {
+                console.log("ERROR", error)
+                setUser(null);
+            })
+    }
 
 
     const handleLogin = (e) => {
@@ -52,7 +65,7 @@ const Login = () => {
                             <input type={showPassword ? "text" : "password"} name='password' placeholder="password" className="input input-bordered" required />
                             <button
                                 onClick={() => setShowPassword(!showPassword)}
-                                className="btn btn-sm absolute right-20 bottom-[305px]">
+                                className="btn btn-sm absolute right-20 bottom-[225px]">
                                 {
                                     showPassword ? <FaRegEye /> : <RiEyeCloseLine />
                                 }
@@ -72,6 +85,7 @@ const Login = () => {
                         </div>
                     </form>
                 </div>
+                <div className="divider lg:divider-horizontal">OR</div>
                 {/* Social */}
                 <div className="card bg-base-100 image-full w-96 shadow-xl">
                     <figure>
@@ -81,7 +95,7 @@ const Login = () => {
                     </figure>
                     <div className="card-body flex justify-center items-center">
                         <h2 className=" text-center text-2xl font-bold">Social</h2>
-                        <button className="btn btn-primary w-full">Log in with google</button>
+                        <button onClick={handleGoolge} className="btn btn-primary w-full">Log in with google</button>
 
                     </div>
                 </div>

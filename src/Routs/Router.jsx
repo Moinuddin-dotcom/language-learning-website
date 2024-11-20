@@ -42,7 +42,7 @@ const Router = createBrowserRouter([
         element: <AboutUs />
     },
     {
-        path: "profile",
+        path: "/profile",
         element:
             <PrivateRouter>
                 <MyProfile />

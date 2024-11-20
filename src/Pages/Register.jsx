@@ -4,12 +4,26 @@ import { AuthContext } from '../Provider/AuthProvider'
 import toast, { Toaster } from 'react-hot-toast';
 import { FaRegEye } from 'react-icons/fa';
 import { RiEyeCloseLine } from 'react-icons/ri';
+import socialbg from "../../sitePicture/social.jpg"
 
 const Register = () => {
-    const { creatUser, setUser, updateUserProfile } = useContext(AuthContext)
+    const { creatUser, setUser, updateUserProfile, handleGoolgeLogIn } = useContext(AuthContext)
     const [error, setError] = useState({})
     const navigate = useNavigate()
     const [showPassword, setShowPassword] = useState(false);
+
+    const handleGoolge = () => {
+        handleGoolgeLogIn()
+            .then((result) => {
+                console.log(result.user)
+                setUser(result.user)
+                navigate("/")
+            })
+            .catch((error) => {
+                console.log("ERROR", error)
+                setUser(null);
+            })
+    }
     const handleRegisterFrom = (e) => {
         e.preventDefault();
         const form = new FormData(e.target)
@@ -25,6 +39,11 @@ const Register = () => {
         if (password.length < 6) {
             setError({ ...error, password: "Password should be at least 6 characters or long." })
             toast.error('Use meaningful password')
+            return
+        }
+        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*])[A-Za-z\d!@#$%^&*]{6,}$/;
+        if (!passwordRegex.test(password)) {
+            setError(toast.error('Use a special password'));
             return
         }
         console.log({ name, photo, email, password })
@@ -56,7 +75,7 @@ const Register = () => {
     return (
         <div>
             <Toaster />
-            <main className='min-h-screen flex justify-center items-center'>
+            <main className='min-h-screen flex justify-center items-center gap-10'>
                 <div className="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl p-10">
                     <h1 className='text-center'> Register in Dashboard</h1>
                     <form onSubmit={handleRegisterFrom} className="card-body">
@@ -114,6 +133,20 @@ const Register = () => {
                             </p>
                         </div>
                     </form>
+                </div>
+                <div className="divider lg:divider-horizontal">OR</div>
+                {/* Social */}
+                <div className="card bg-base-100 image-full w-96 shadow-xl">
+                    <figure>
+                        <img
+                            src={socialbg}
+                            alt="icon" />
+                    </figure>
+                    <div className="card-body flex justify-center items-center">
+                        <h2 className=" text-center text-2xl font-bold">Social</h2>
+                        <button onClick={handleGoolge} className="btn btn-primary w-full">Log in with google</button>
+
+                    </div>
                 </div>
             </main>
         </div>
