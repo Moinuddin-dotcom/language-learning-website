@@ -15,8 +15,9 @@ const Nav = () => {
         }
     </>
     return (
-        <div className="navbar bg-base-100 max-w-[90vw] mx-auto">
-            <div className="navbar-start">
+        <div className='bg-[#F8DAD0] bg-gradient-to-r from-[#0C5776] to-[#001C44]'>
+        <div className="navbar max-w-[90vw] mx-auto bg-[#F8DAD0] border-t border-gray-400 bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white">
+            <div className="navbar-start ">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
                         <svg
@@ -57,12 +58,13 @@ const Nav = () => {
                 {/* <div className="email btn">{user?.email}</div> */}
                 {
                     user && user?.email ?
-                        <button onClick={logOut} className="btn">Log out</button>
+                        <button onClick={logOut} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white rounded-full">Log out</button>
                         :
-                        <Link to={"/auth/login"} className="btn">Log in</Link>
+                        <Link to={"/auth/login"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white rounded-full">Log in</Link>
                 }
                 {/* <Link to={"/auth/login"} className="btn">Log in</Link> */}
             </div>
+        </div>
         </div>
     )
 }

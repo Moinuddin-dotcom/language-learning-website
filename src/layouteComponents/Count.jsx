@@ -20,10 +20,11 @@ const Count = () => {
 
     return (
         <div>
-            <div className='text-center space-y-5 my-20 px-5 border' >
-                <h1 className='font-bold text-4xl' data-aos="fade-up" data-aos-once="false">Success</h1>
-                <p className=' text-lg text-gray-500' data-aos="fade-up" data-aos-once="false">Have real conversations faster. Whether you’re learning with the award-winning <br /> app or accessing live online classes taught by world-class teachers, <br /> the Babbel Method is designed to get you speaking within just three weeks</p>
-                <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 items-center space-y-5' data-aos="fade-up" data-aos-once="false">
+            <div className='text-center space-y-5 border-t-[#001C44] border-2 py-28 px-5 bg-gradient-to-b from-[#2D99AE] to-[#001C44] text-white ' >
+            {/* bg-[#2D99AE] */}
+                <h1 className='font-bold text-6xl' data-aos="fade-up" data-aos-once="false">The Proven Lingo Dingo</h1>
+                <p className=' text-md text-white' data-aos="fade-up" data-aos-once="false">Have real conversations faster. Whether you’re learning with the award-winning <br /> app or accessing live online classes taught by world-class teachers, <br /> the Babbel Method is designed to get you speaking within just three weeks</p>
+                <div className=' grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-between items-center space-y-5' data-aos="fade-up" data-aos-once="false">
                     <div className="user border p-10 flex flex-col justify-center items-center font-bold rounded-xl space-y-2 w-[250px]">
                         <div className="logo text-4xl">
                             <FaUserGraduate className='text-green-600' />

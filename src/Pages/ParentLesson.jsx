@@ -10,7 +10,7 @@ const ParentLesson = () => {
     const allData = useLoaderData()
     // console.log(allData)
     return (
-        <div>
+        <div className='bg-gradient-to-b from-[#2D99AE] to-[#001C44]'>
             <Helmet>
                 <title>Start-learning</title>
             </Helmet>
@@ -20,16 +20,19 @@ const ParentLesson = () => {
             <main>
                 {/* <h1>Start Learning</h1>
                 <p>Welcome to our learning platform. Here, you will find various resources to help you improve your linguistic skills.</p> */}
-                <div className="learningAndTutorial lg:grid grid-cols-12 space-y-10 gap-5 border-2 max-w-[90vw] mx-auto p-5">
+                <div className="learningAndTutorial lg:grid grid-cols-12 space-y-10 gap-5 max-w-[90vw] mx-auto p-5
+                ">
 
                     <div className="start-learning  col-span-6  px-5 ">
-                        <div className='grid grid-cols-2 gap-10 my-10'>
-                        {
-                            allData.map(lesson =>
-                                <Link to={`/learning/${lesson.Lesson_no}`} className="btn btn-wide btn-warning" key={lesson.id}>
-                                    Lesson:{lesson.Lesson_no}</Link >
-                            )
-                        }
+                    <h1 className='text-black font-semibold text-center text-xl bg-[#F8DAD0] py-2 rounded-xl cursor-pointer'>Read our Lessons</h1>
+                        <div className='grid md:grid-cols-2 lg:grid-cols-1 xl:lg:grid-cols-2 gap-10 my-10'>
+                           
+                            {
+                                allData.map(lesson =>
+                                    <Link to={`/learning/${lesson.Lesson_no}`} className="btn btn-wide bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white" key={lesson.id}>
+                                        Lesson:{lesson.Lesson_no}</Link >
+                                )
+                            }
                         </div>
                         {/* {
                             allData.map((learningCard) =>
@@ -41,7 +44,7 @@ const ParentLesson = () => {
 
                     {/* tutorial section */}
                     <div className="tutorial space-y-5 col-span-6">
-                        <button className="btn btn-warning w-full">Tutorials:</button>
+                        <button className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white w-full">Tutorials:</button>
                         {/* <video src="https://www.youtube.com/watch?v=fOwU3Iav72c"></video> */}
                         <iframe
                             width="100%"

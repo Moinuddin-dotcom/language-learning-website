@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
     return (
-        <footer className="footer footer-center bg-gray-600 text-white p-10">
+        <footer className="footer footer-center bg-[#001C44] text-white p-10">
             <aside>
                 {/* <svg
                     width="50"

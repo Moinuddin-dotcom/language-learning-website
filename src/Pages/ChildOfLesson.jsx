@@ -29,14 +29,14 @@ const ChildOfLesson = () => {
         // }
     }, [data, Lesson_no])
     return (
-        <div>
+        <div className='bg-gradient-to-r from-[#0C5776] from-10% via-[#F8DAD0] via-30% to-[#001C44] to-90% '>
             <Helmet>
                 <title>Lesson no: {Lesson_no}</title>
             </Helmet>
             <nav>
                 <Nav />
             </nav>
-            <main className='lg:grid grid-cols-2 gap-10 xl:max-w-[70vw] lg:max-w-[90vw] md:max-w-[70vw] max-w-[80vw] mx-auto my-20'>
+            <main className='lg:grid grid-cols-2 gap-10 xl:max-w-[70vw] lg:max-w-[90vw] md:max-w-[70vw] max-w-[80vw] mx-auto my-20 space-y-4'>
                 {
                     singleCard.map(cards =>
                         <ChildOfLessonStyling key={cards.id} cards={cards} />

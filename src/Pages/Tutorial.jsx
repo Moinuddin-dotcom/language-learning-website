@@ -5,7 +5,7 @@ import { Helmet } from 'react-helmet-async'
 
 const Tutorial = () => {
     return (
-        <div className='main'>
+        <div className='main bg-gradient-to-b from-[#2D99AE] to-[#001C44] text-white'>
             <Helmet>
                 <title>Lingo Bingo | Tutorial</title>
             </Helmet>
@@ -13,8 +13,9 @@ const Tutorial = () => {
                 <Nav />
             </nav>
             <main>
-                <div className='max-w-[80vw] mx-auto mt-20 grid grid-cols-2  gap-10'>
-                    <div>
+                <h1 className='text-black font-semibold text-center text-xl bg-[#F8DAD0] py-2 my-2 cursor-pointer'>Tutorials</h1>
+                <div className='max-w-[80vw] mx-auto mt-20 grid md:grid-cols-2  gap-10'>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -24,9 +25,9 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
-                    <div>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -36,9 +37,9 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
-                    <div>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -48,9 +49,9 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
-                    <div>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -60,9 +61,9 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
-                    <div>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -72,9 +73,9 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
-                    <div>
+                    <div className='space-y-4'>
                         <iframe
                             width="100%"
                             height="315"
@@ -84,7 +85,7 @@ const Tutorial = () => {
                             allowFullScreen
                             className='rounded-2xl'>
                         </iframe>
-                        <Link to={"/learning"} className="btn">Learn Vocabularies</Link>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
                     </div>
                 </div>
             </main>
