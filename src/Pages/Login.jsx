@@ -48,9 +48,9 @@ const Login = () => {
     }
     return (
         <div>
-<Helmet>
-    <title>Lingo Bingo | Login</title>
-</Helmet>
+            <Helmet>
+                <title>Lingo Bingo | Login</title>
+            </Helmet>
             <main className='min-h-screen flex justify-center items-center gap-10'>
                 <div className="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl p-10">
                     <h1 className='text-center'> Log in Dashboard</h1>

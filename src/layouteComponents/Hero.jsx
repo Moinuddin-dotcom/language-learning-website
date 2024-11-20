@@ -11,6 +11,7 @@ const Hero = () => {
     return (
         <div
             className={"hero min-h-screen bg-base-200"}>
+                {/* <img className="opacity-[0.5]" src='../../sitePicture/hero-bg.png' alt="" /> */}
             {/* // className="hero min-h-screen bg-{bg} bg-cover bg-no-repeat bg-center "> */}
             <div className="hero-content flex-col lg:flex-row-reverse">
                 {/* <img

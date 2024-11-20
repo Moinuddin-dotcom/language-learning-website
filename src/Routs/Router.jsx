@@ -14,6 +14,7 @@ import PrivateRouter from "./PrivateRouter"
 import MyProfile from "../layout/MyProfile"
 import Error from "../layout/Error"
 import Count from "../layouteComponents/Count"
+import LearningWay from "../layouteComponents/LearningWay"
 
 
 const Router = createBrowserRouter([
@@ -24,9 +25,9 @@ const Router = createBrowserRouter([
         children: [
             {
                 path: "/",
-                element: <Count />
-            }
-        ]
+                element: <Count />,
+            },
+        ],
     },
     {
         path: "/learning",
