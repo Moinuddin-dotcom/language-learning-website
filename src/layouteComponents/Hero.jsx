@@ -11,12 +11,9 @@ const Hero = () => {
     return (
         <div
             className={"hero min-h-screen bg-base-200"}>
-                {/* <img className="opacity-[0.5]" src='../../sitePicture/hero-bg.png' alt="" /> */}
+            {/* <img className="opacity-[0.5]" src='../../sitePicture/hero-bg.png' alt="" /> */}
             {/* // className="hero min-h-screen bg-{bg} bg-cover bg-no-repeat bg-center "> */}
             <div className="hero-content flex-col lg:flex-row-reverse">
-                {/* <img
-                    src={heroImg}
-                    className="lg:max-w-xl rounded-lg " /> */}
                 <div>
                     <div className="carousel w-[40vw]">
                         <div id="item1" className="carousel-item w-full">

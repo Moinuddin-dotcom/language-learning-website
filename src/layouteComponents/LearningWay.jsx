@@ -29,9 +29,9 @@ const LearningWay = () => {
             <div className="title">
                 <h1 className='text-4xl font-bold py-10 text-center'>Learn the way you want</h1>
             </div>
-            <div className="learn-way-card grid grid-cols-2  max-w-[80vw] mx-auto ">
+            <div className="learn-way-card grid md:grid-cols-2 lg:max-w-[80vw] md:max-w-[90vw] mx-auto ">
                 <div className="card justify-self-center" data-aos="fade-right" data-aos-once="false">
-                    <div className="card bg-base-100 w-96 border  flex-grow">
+                    <div className="card bg-base-100 w-96 md:w-72 lg:w-96  border  flex-grow">
                         <div className="card-body">
                             <button className="card-title btn btn-sm bg-orange-200 hover:bg-orange-200 ">Lingo Bingo App</button>
                             <h1 className="card-title">Award-winning courses to explore at your own pace</h1>
@@ -50,9 +50,9 @@ const LearningWay = () => {
                     </div>
                 </div>
                 <div className="card justify-self-center" data-aos="fade-left" data-aos-once="false">
-                    <div className="card bg-base-100 w-96 border">
+                    <div className="card bg-base-100 w-96 md:w-72 lg:w-96  border">
                         <div className="card-body">
-                            <button className="card-title btn btn-sm bg-purple-300 hover:bg-purple-300 ">Lingo Bingo App</button>
+                            <button className="card-title btn btn-sm bg-purple-300 hover:bg-purple-300 ">Lingo Bingo Live</button>
                             <h1 className="card-title">Live online language classes with expert teachers</h1>
                             <p className='flex items-start gap-2'><FaRegCircleCheck className='text-4xl' /> <span>Both 1:1 Private Classes and Group Classes with max. 6 students are available</span></p>
                             <p className='flex items-start gap-2'><FaRegCircleCheck className='text-2xl' /> <span>Choose from hundreds of classes that fit your schedule</span></p>
