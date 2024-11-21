@@ -7,7 +7,7 @@ import { Helmet } from 'react-helmet-async'
 
 const ChildOfLesson = () => {
     const { Lesson_no } = useParams()
-    console.log(Lesson_no)
+    // console.log(Lesson_no)
     const data = useLoaderData()
     // console.log(data)
 
@@ -15,7 +15,7 @@ const ChildOfLesson = () => {
     const [singleCard, setSingleCard] = useState([])
     // const [loading, setloading] = useState(true)
     // console.log(loading)
-    console.log(singleCard)
+    // console.log(singleCard)
     useEffect(() => {
         if (Lesson_no) {
             const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no == Lesson_no)

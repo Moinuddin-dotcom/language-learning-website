@@ -10,7 +10,7 @@ const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null)
     const [loading, setLoading] = useState(true)
     const provider = new GoogleAuthProvider()
-    console.log(user, loading)
+    // console.log(user, loading)
 
     const creatUser = (email, password) => {
         setLoading(true)
@@ -40,7 +40,7 @@ const AuthProvider = ({ children }) => {
         setLoading(true)
         return signOut(auth)
             .then(() => {
-                console.log("User signed out")
+                // console.log("User signed out")
                 // setUser(null)
             })
             .catch(err => {

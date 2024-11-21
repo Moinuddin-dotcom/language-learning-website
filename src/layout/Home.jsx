@@ -7,6 +7,7 @@ import { Outlet } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 
 const Home = () => {
+    // console.log(import.meta.env.VITE_a)
     return (
         <div>
             <Helmet>

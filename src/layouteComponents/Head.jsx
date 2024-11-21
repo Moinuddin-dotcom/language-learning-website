@@ -5,6 +5,7 @@ import 'animate.css';
 
 const Head = () => {
     const { user } = useContext(AuthContext)
+   
     return (
         // <div className='flex justify-center items-center py-3 px-2  bg-gradient-to-r from-[#F8DAD0] to-[#001C44]  gap-5'>
         <div className='flex justify-center items-center py-3 px-2  bg-gradient-to-r from-[#0C5776] from-10% via-[#F8DAD0] via-30% to-[#001C44] to-90%  gap-5'>

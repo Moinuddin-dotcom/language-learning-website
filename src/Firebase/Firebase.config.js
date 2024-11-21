@@ -5,12 +5,12 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyB4GHk9x3tm3iz-Sh-EYCZCrPE17PlFS1o",
-  authDomain: "lingo-bingo-1d507.firebaseapp.com",
-  projectId: "lingo-bingo-1d507",
-  storageBucket: "lingo-bingo-1d507.firebasestorage.app",
-  messagingSenderId: "1047561583023",
-  appId: "1:1047561583023:web:2d09a1d9de6fdecc21975a"
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId
 };
 
 // Initialize Firebase

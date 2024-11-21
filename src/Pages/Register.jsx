@@ -16,7 +16,7 @@ const Register = () => {
     const handleGoolge = () => {
         handleGoolgeLogIn()
             .then((result) => {
-                console.log(result.user)
+                // console.log(result.user)
                 setUser(result.user)
                 navigate("/")
             })
@@ -47,13 +47,13 @@ const Register = () => {
             setError(toast.error('Use a special password'));
             return
         }
-        console.log({ name, photo, email, password })
+        // console.log({ name, photo, email, password })
 
 
         creatUser(email, password)
             .then(result => {
                 const user = result
-                console.log("New user created", user)
+                // console.log("New user created", user)
                 toast.success('User registered successfully')
                 setUser(user)
                 updateUserProfile({ displayName: name, photoURL: photo })
@@ -74,21 +74,21 @@ const Register = () => {
 
 
     return (
-        <div>
+        <div className='bg-gradient-to-b from-[#0C5776] from-10% via-[#F8DAD0] via-30% to-[#001C44] to-90% text-white'>
             <Toaster />
             <Helmet>
                 <title>Lingo Bingo | Register</title>
             </Helmet>
             <main className='min-h-screen flex justify-center items-center gap-10'>
-                <div className="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl p-10">
-                    <h1 className='text-center'> Register in Dashboard</h1>
+                <div className="card w-full max-w-xl shrink-0 shadow-2xl p-10 border">
+                    <h1 className='text-center btn rounded-none bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white'> Register in Dashboard</h1>
                     <form onSubmit={handleRegisterFrom} className="card-body">
                         {/* name */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Name</span>
                             </label>
-                            <input type="text" name='name' placeholder="name" className="input input-bordered" required />
+                            <input type="text" name='name' placeholder="name" className="input input-bordered text-black" required />
                         </div>
                         {
                             error.name &&
@@ -100,21 +100,21 @@ const Register = () => {
                             <label className="label">
                                 <span className="label-text">PhotoURL</span>
                             </label>
-                            <input type="text" name='photo' placeholder="PhotoURL" className="input input-bordered" required />
+                            <input type="text" name='photo' placeholder="PhotoURL" className="input input-bordered text-black" required />
                         </div>
                         {/* email */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Email</span>
                             </label>
-                            <input type="email" name='email' placeholder="email" className="input input-bordered" required />
+                            <input type="email" name='email' placeholder="email" className="input input-bordered text-black" required />
                         </div>
                         {/* Password */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Password</span>
                             </label>
-                            <input type={showPassword ? "text" : "password"} name='password' placeholder="password" className="input input-bordered" required />
+                            <input type={showPassword ? "text" : "password"} name='password' placeholder="password" className="input input-bordered text-black" required />
                             <button
                                 onClick={() => setShowPassword(!showPassword)}
                                 className="btn btn-sm absolute right-20 bottom-[192px]">
@@ -129,11 +129,11 @@ const Register = () => {
                         }
                         {/* <button></button> */}
                         <div className="form-control mt-6">
-                            <button className="btn btn-primary">Register</button>
+                            <button className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white">Register</button>
                         </div>
                         <div>
-                            <p className="text-center text-gray-600">Allready have an account?
-                                <Link to={"/auth/login"} className="link link-hover">Log in</Link>
+                            <p className="text-center text-white">Allready have an account?
+                                <Link to={"/auth/login"} className="link link-hover text-green-600 font-semibold ml-2">Log in</Link>
                             </p>
                         </div>
                     </form>
@@ -148,7 +148,7 @@ const Register = () => {
                     </figure>
                     <div className="card-body flex justify-center items-center">
                         <h2 className=" text-center text-2xl font-bold">Social</h2>
-                        <button onClick={handleGoolge} className="btn btn-primary w-full">Log in with google</button>
+                        <button onClick={handleGoolge} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white w-full">Log in with google</button>
 
                     </div>
                 </div>
