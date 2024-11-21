@@ -21,7 +21,7 @@ const Count = () => {
     return (
         <div>
             <div className='text-center space-y-5 border-t-[#001C44] border-2 py-28 px-5 bg-gradient-to-b from-[#2D99AE] to-[#001C44] text-white ' >
-            {/* bg-[#2D99AE] */}
+                {/* bg-[#2D99AE] */}
                 <h1 className='font-bold text-6xl' data-aos="fade-up" data-aos-once="false">The Proven Lingo Dingo</h1>
                 <p className=' text-md text-white' data-aos="fade-up" data-aos-once="false">Have real conversations faster. Whether you’re learning with the award-winning <br /> app or accessing live online classes taught by world-class teachers, <br /> the Babbel Method is designed to get you speaking within just three weeks</p>
                 <div className=' grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-between items-center space-y-5' data-aos="fade-up" data-aos-once="false">
@@ -29,10 +29,8 @@ const Count = () => {
                         <div className="logo text-4xl">
                             <FaUserGraduate className='text-green-600' />
                         </div>
-                        <div className='text-4xl' data-aos-once="false">
-                            <CountUp
-
-                                start={0} end={100} delay={0}>
+                        <div className='text-4xl' >
+                            <CountUp start={0} end={100} delay={0}>
                                 {({ countUpRef }) => (
                                     <div>
                                         <span ref={countUpRef} />K
@@ -46,7 +44,7 @@ const Count = () => {
                         <div className="lesson text-4xl">
                             <MdOutlineNoteAlt className='text-green-600' />
                         </div>
-                        <div className='text-4xl'>
+                        <div className='text-4xl' >
                             <CountUp start={0} end={10} delay={1}>
                                 {({ countUpRef }) => (
                                     <div>
@@ -61,7 +59,7 @@ const Count = () => {
                         <div className="vocabulary text-4xl">
                             <IoBookOutline className='text-green-600' />
                         </div>
-                        <div className='text-4xl'>
+                        <div className='text-4xl' >
                             <CountUp start={0} end={10} delay={2}>
                                 {({ countUpRef }) => (
                                     <div>
@@ -77,7 +75,7 @@ const Count = () => {
 
                             <RiEye2Line className='text-green-600' />
                         </div>
-                        <div className='text-4xl'>
+                        <div className='text-4xl' >
                             <CountUp start={0} end={50} delay={3}>
                                 {({ countUpRef }) => (
                                     <div>
