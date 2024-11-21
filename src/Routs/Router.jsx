@@ -32,7 +32,10 @@ const Router = createBrowserRouter([
     },
     {
         path: "/tutorial",
-        element: <Tutorial />
+        element:
+            <PrivateRouter>
+                <Tutorial />
+            </PrivateRouter>
     },
     {
         path: "/learning/:Lesson_no",
