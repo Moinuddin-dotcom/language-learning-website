@@ -37,7 +37,7 @@ const ParentLesson = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/gR0SYOCZaNY"
+                            src="https://www.youtube.com/embed/YCu45ILtikE"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -46,7 +46,7 @@ const ParentLesson = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/MiXoD55cKKM"
+                            src="https://www.youtube.com/embed/owUGucV83fU"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen

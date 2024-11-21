@@ -20,7 +20,7 @@ const Tutorial = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/gR0SYOCZaNY"
+                            src="https://www.youtube.com/embed/YCu45ILtikE"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -32,7 +32,7 @@ const Tutorial = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/MiXoD55cKKM"
+                            src="https://www.youtube.com/embed/owUGucV83fU"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -56,7 +56,7 @@ const Tutorial = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/ieyLUxtwch4"
+                            src="https://www.youtube.com/embed/VlYYe9E17kU"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -68,7 +68,7 @@ const Tutorial = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/wtiFx1TRCq0"
+                            src="https://www.youtube.com/embed/Xz05x6qWCc0"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -80,7 +80,31 @@ const Tutorial = () => {
                         <iframe
                             width="100%"
                             height="315"
-                            src="https://www.youtube.com/embed/CEx2fPn-_UE"
+                            src="https://www.youtube.com/embed/kfBeoWLCosA"
+                            title="YouTube video"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                            className='rounded-2xl'>
+                        </iframe>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
+                    </div>
+                    <div className='space-y-4'>
+                        <iframe
+                            width="100%"
+                            height="315"
+                            src="https://www.youtube.com/embed/Tzs8uwrYWJQ"
+                            title="YouTube video"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowFullScreen
+                            className='rounded-2xl'>
+                        </iframe>
+                        <Link to={"/learning"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white btn-wide">Learn Vocabularies</Link>
+                    </div>
+                    <div className='space-y-4'>
+                        <iframe
+                            width="100%"
+                            height="315"
+                            src="https://www.youtube.com/embed/_ncZ7-VWd5c"
                             title="YouTube video"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
