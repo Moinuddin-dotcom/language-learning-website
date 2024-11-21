@@ -14,20 +14,22 @@ const MyProfile = () => {
             <nav>
                 <Nav />
             </nav>
-            <main className='max-w-[50vw] mx-auto my-20 h-40'>
-                {user && user?.email && <h1 className='font-bold text-center my-20 text-6xl bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white p-2 rounded-full animate__animated animate__tada'>Welcome! {user.displayName}</h1>}
+            <main className='max-w-[50vw] mx-auto my-20 '>
+                {user && user?.email && <h1 className='font-bold text-center my-20 md:text-6xl bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white p-2 rounded-full animate__animated animate__tada '>Welcome! {user.displayName}</h1>}
                 {
                     user && user?.email &&
-                    <div className="card card-side border border-white text-white p-5 ">
-                        <figure>
-                            <img
-                                className='rounded-xl w-[300px]'
-                                src={user.photoURL}
-                                alt="user_image" />
-                        </figure>
-                        <div className="card-body">
-                            <h2 className="card-title">Name: {user.displayName}</h2>
-                            <p>{user.email}</p>
+                    <div className="card  flex border border-white text-white p-5 ">
+                        <div>
+                            <figure>
+                                <img
+                                    className='rounded-xl w-[100px] md:w-[300px]'
+                                    src={user.photoURL}
+                                    alt="user_image" />
+                            </figure>
+                        </div>
+                        <div className="card-body text-center">
+                            <h2 className="md:text-2xl font-bold text-center">Name: {user.displayName}</h2>
+                            <p>Email: {user.email}</p>
                             <button className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white">Update your profile</button>
                         </div>
                     </div>

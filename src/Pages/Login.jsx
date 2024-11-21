@@ -51,7 +51,7 @@ const Login = () => {
             <Helmet>
                 <title>Lingo Bingo | Login</title>
             </Helmet>
-            <main className='min-h-screen flex justify-center items-center gap-10'>
+            <main className='min-h-screen md:flex justify-center items-center gap-10'>
                 <div className="card  w-full max-w-xl shrink-0 shadow-2xl p-10 border">
                     <h1 className='text-center btn rounded-none bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white'> Log in Dashboard</h1>
                     <form onSubmit={handleLogin} className="card-body">
