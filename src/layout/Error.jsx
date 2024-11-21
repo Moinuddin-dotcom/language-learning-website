@@ -7,7 +7,6 @@ const Error = () => {
                 404 This page not found
             </p>
             <div className="text-center">
-
                 <Link to={"/"} className="btn btn-wide btn-warning">Go Back to Home Page</Link>
             </div>
         </div>

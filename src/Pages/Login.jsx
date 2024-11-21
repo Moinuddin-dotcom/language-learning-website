@@ -5,6 +5,7 @@ import { FaRegEye } from 'react-icons/fa'
 import { RiEyeCloseLine } from 'react-icons/ri'
 import socialbg from "../../sitePicture/social.jpg"
 import { Helmet } from 'react-helmet-async'
+import toast, { Toaster } from 'react-hot-toast'
 
 const Login = () => {
     const { userlogIn, setUser, handleGoolgeLogIn } = useContext(AuthContext)
@@ -42,12 +43,14 @@ const Login = () => {
                 navigate(location?.state ? location.state : "/")
             })
             .catch(err => {
-                console.log(err.message)
+                // console.log(err.message)
+                toast.error('Email or password is not valid', err)
             })
 
     }
     return (
         <div className='bg-gradient-to-b from-[#0C5776] from-10% via-[#F8DAD0] via-30% to-[#001C44] to-90% text-white'>
+            <Toaster />
             <Helmet>
                 <title>Lingo Bingo | Login</title>
             </Helmet>

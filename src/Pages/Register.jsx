@@ -81,7 +81,7 @@ const Register = () => {
             </Helmet>
             <main className='min-h-screen md:flex justify-center items-center gap-10'>
                 <div className="card w-full max-w-xl shrink-0 shadow-2xl p-10 border">
-                    <h1 className='text-center btn rounded-none bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white'> Register in Dashboard</h1>
+                    <h1 className='text-center btn rounded-none bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white'> Register Dashboard</h1>
                     <form onSubmit={handleRegisterFrom} className="card-body">
                         {/* name */}
                         <div className="form-control">

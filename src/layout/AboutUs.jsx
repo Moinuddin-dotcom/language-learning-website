@@ -74,24 +74,6 @@ const AboutUs = () => {
                         By transforming vocabulary building into a playful and structured activity, Lingo Bingo ensures that users not only learn new words but also retain them effectively while building confidence in their language abilities.
                     </span>
                 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
             </main>
             <footer>
                 <Footer />

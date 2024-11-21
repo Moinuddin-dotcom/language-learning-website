@@ -3,6 +3,7 @@ import Nav from '../layouteComponents/Nav'
 import { AuthContext } from '../Provider/AuthProvider'
 import { Helmet } from 'react-helmet-async'
 import 'animate.css';
+import Footer from '../layouteComponents/Footer';
 
 const MyProfile = () => {
     const { user } = useContext(AuthContext)
@@ -35,6 +36,7 @@ const MyProfile = () => {
                     </div>
                 }
             </main>
+            <Footer />
         </div>
     )
 }

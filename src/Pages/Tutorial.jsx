@@ -2,6 +2,7 @@ import React from 'react'
 import Nav from '../layouteComponents/Nav'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
+import Footer from '../layouteComponents/Footer'
 
 const Tutorial = () => {
     return (
@@ -12,7 +13,7 @@ const Tutorial = () => {
             <nav>
                 <Nav />
             </nav>
-            <main>
+            <main className='my-20'>
                 <h1 className='text-black font-semibold text-center text-xl bg-[#F8DAD0] py-2 my-2 cursor-pointer'>Tutorials</h1>
                 <div className='max-w-[80vw] mx-auto mt-20 grid md:grid-cols-2  gap-10'>
                     <div className='space-y-4'>
@@ -89,6 +90,7 @@ const Tutorial = () => {
                     </div>
                 </div>
             </main>
+            <Footer />
         </div>
     )
 }
