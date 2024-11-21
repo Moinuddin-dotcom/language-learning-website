@@ -88,7 +88,8 @@ const Login = () => {
                     </form>
                 </div>
                 <div className="divider lg:divider-horizontal ">OR</div>
-                {/* Social */}
+
+                
                 <div className="card bg-base-100 image-full w-96 shadow-xl">
                     <figure>
                         <img

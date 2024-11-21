@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 import { createContext } from "react"
 import app from "../Firebase/Firebase.config"
 import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
+import toast from "react-hot-toast";
 
 export const AuthContext = createContext()
 const auth = getAuth(app)
