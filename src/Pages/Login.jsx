@@ -17,7 +17,6 @@ const Login = () => {
     const handleGoolge = () => {
         handleGoolgeLogIn()
             .then((result) => {
-                // console.log(result.user)
                 setUser(result.user)
                 navigate("/")
             })
@@ -33,17 +32,14 @@ const Login = () => {
         const form = new FormData(e.target)
         const email = form.get('email')
         const password = form.get('password')
-        // console.log({ email, password })
 
         userlogIn(email, password)
             .then(result => {
                 const user = result.user
-                // console.log("User logged in", user)
                 setUser(user)
                 navigate(location?.state ? location.state : "/")
             })
             .catch(err => {
-                // console.log(err.message)
                 toast.error('Email or password is not valid', err)
             })
 

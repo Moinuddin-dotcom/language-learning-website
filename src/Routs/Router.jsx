@@ -1,9 +1,6 @@
 import { createBrowserRouter } from "react-router-dom"
 import Home from "../layout/Home"
-import StartLearning from "../Pages/ParentLesson"
 import Tutorial from "../Pages/Tutorial"
-import StartLearningDetails from "../Pages/ChildOfLesson"
-import AllLearning from "../Pages/ChildOfLessonStyling"
 import ParentLesson from "../Pages/ParentLesson"
 import ChildOfLesson from "../Pages/ChildOfLesson"
 import AboutUs from "../layout/AboutUs"
@@ -14,7 +11,6 @@ import PrivateRouter from "./PrivateRouter"
 import MyProfile from "../layout/MyProfile"
 import Error from "../layout/Error"
 import Count from "../layouteComponents/Count"
-import LearningWay from "../layouteComponents/LearningWay"
 
 
 const Router = createBrowserRouter([
@@ -32,7 +28,6 @@ const Router = createBrowserRouter([
     {
         path: "/learning",
         element: <ParentLesson />,
-        // loader: () => fetch('Lesson.json')
         loader: () => fetch('/OnlyLesson.json'),
     },
     {
@@ -72,10 +67,6 @@ const Router = createBrowserRouter([
             }
         ]
     },
-    // {
-    //     path: "*",
-    //     element: <h1>Error</h1>
-    // }
 ])
 
 export default Router

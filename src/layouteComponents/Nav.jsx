@@ -55,14 +55,12 @@ const Nav = () => {
                     </div>
                     : ""
                 }
-                {/* <div className="email btn">{user?.email}</div> */}
                 {
                     user && user?.email ?
                         <button onClick={logOut} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white rounded-full">Log out</button>
                         :
                         <Link to={"/auth/login"} className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white rounded-full">Log in</Link>
                 }
-                {/* <Link to={"/auth/login"} className="btn">Log in</Link> */}
             </div>
         </div>
         </div>

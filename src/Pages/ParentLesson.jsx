@@ -8,7 +8,6 @@ import { Helmet } from 'react-helmet-async'
 
 const ParentLesson = () => {
     const allData = useLoaderData()
-    // console.log(allData)
     return (
         <div className='bg-gradient-to-b from-[#2D99AE] to-[#001C44]'>
             <Helmet>
@@ -18,8 +17,6 @@ const ParentLesson = () => {
                 <Nav />
             </nav>
             <main>
-                {/* <h1>Start Learning</h1>
-                <p>Welcome to our learning platform. Here, you will find various resources to help you improve your linguistic skills.</p> */}
                 <div className="learningAndTutorial lg:grid grid-cols-12 space-y-10 gap-5 max-w-[90vw] mx-auto p-5
                 ">
 
@@ -34,18 +31,9 @@ const ParentLesson = () => {
                                 )
                             }
                         </div>
-                        {/* {
-                            allData.map((learningCard) =>
-                                <ParentLessonStyling key={learningCard.Id} learningCard={learningCard} />)
-                        } */}
-                        {/* <button onClick={allCardDisplay} className="btn">Show all</button> */}
                     </div>
-
-
-                    {/* tutorial section */}
                     <div className="tutorial space-y-5 col-span-6">
                         <button className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white w-full">Tutorials:</button>
-                        {/* <video src="https://www.youtube.com/watch?v=fOwU3Iav72c"></video> */}
                         <iframe
                             width="100%"
                             height="315"

@@ -7,26 +7,13 @@ import { Helmet } from 'react-helmet-async'
 
 const ChildOfLesson = () => {
     const { Lesson_no } = useParams()
-    // console.log(Lesson_no)
     const data = useLoaderData()
-    // console.log(data)
-
-    // const [singleCard, setSingleCard] = useState({})
     const [singleCard, setSingleCard] = useState([])
-    // const [loading, setloading] = useState(true)
-    // console.log(loading)
-    // console.log(singleCard)
     useEffect(() => {
         if (Lesson_no) {
             const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no == Lesson_no)
             setSingleCard(selectedCard)
-            // setloading(selectedCard)
         }
-        // if (!Lesson_no) {
-        //     // setSingleCard(singleCard)
-        //     const selectedCard = [...data].filter(lessonCard => lessonCard.Lesson_no !== Lesson_no)
-        //     setSingleCard(selectedCard)
-        // }
     }, [data, Lesson_no])
     return (
         <div className='bg-gradient-to-r from-[#0C5776] from-10% via-[#F8DAD0] via-30% to-[#001C44] to-90% '>

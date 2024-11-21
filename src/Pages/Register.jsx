@@ -16,7 +16,6 @@ const Register = () => {
     const handleGoolge = () => {
         handleGoolgeLogIn()
             .then((result) => {
-                // console.log(result.user)
                 setUser(result.user)
                 navigate("/")
             })
@@ -47,19 +46,15 @@ const Register = () => {
             setError(toast.error('Use a special password'));
             return
         }
-        // console.log({ name, photo, email, password })
 
 
         creatUser(email, password)
             .then(result => {
                 const user = result
-                // console.log("New user created", user)
                 toast.success('User registered successfully')
                 setUser(user)
                 updateUserProfile({ displayName: name, photoURL: photo })
                     .then(() => {
-                        // console.log("User profile updated", result)
-                        // toast.success('Profile updated successfully')
                         navigate("/auth/login")
                     })
                     .catch(err => {
@@ -83,7 +78,6 @@ const Register = () => {
                 <div className="card w-full max-w-xl shrink-0 shadow-2xl p-10 border">
                     <h1 className='text-center btn rounded-none bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white'> Register Dashboard</h1>
                     <form onSubmit={handleRegisterFrom} className="card-body">
-                        {/* name */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Name</span>
@@ -95,21 +89,18 @@ const Register = () => {
                             <p className="text-red-500 text-xs">{error.name}</p>
 
                         }
-                        {/* photoURL */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">PhotoURL</span>
                             </label>
                             <input type="text" name='photo' placeholder="PhotoURL" className="input input-bordered text-black" required />
                         </div>
-                        {/* email */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Email</span>
                             </label>
                             <input type="email" name='email' placeholder="email" className="input input-bordered text-black" required />
                         </div>
-                        {/* Password */}
                         <div className="form-control">
                             <label className="label">
                                 <span className="label-text">Password</span>
@@ -127,7 +118,6 @@ const Register = () => {
                             error.password &&
                             <p className="text-red-500 text-xs">{error.password}</p>
                         }
-                        {/* <button></button> */}
                         <div className="form-control mt-6">
                             <button className="btn bg-gradient-to-r from-[#0C5776] to-[#001C44] text-white">Register</button>
                         </div>
@@ -139,7 +129,6 @@ const Register = () => {
                     </form>
                 </div>
                 <div className="divider lg:divider-horizontal">OR</div>
-                {/* Social */}
                 <div className="card bg-base-100 image-full w-96 shadow-xl">
                     <figure>
                         <img
